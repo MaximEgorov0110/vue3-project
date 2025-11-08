@@ -1,0 +1,1 @@
+import{d as t,A as o,_ as n,c as s,x as c,o as r}from"./index-Cm2UYsKj.js";const a=t({name:"SelectButon",components:{},props:{},setup(){return{count:o(0)}}});function p(e,u,d,l,_,f){return r(),s("button",null,[c(e.$slots,"default",{},void 0)])}const i=n(a,[["render",p],["__scopeId","data-v-2bfc33e0"]]);export{i as S};
