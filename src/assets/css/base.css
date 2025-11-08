@@ -1,0 +1,27 @@
+* {
+  font-family: Montserrat, 'Courier New', Courier, monospace;
+  color: #FFFFFF;
+}
+
+body {
+  font-family: Montserrat, 'Courier New', Courier, monospace;
+}
+
+a {
+  font-family: Montserrat, 'Courier New', Courier, monospace;
+}
+
+.container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 16px;
+
+  @media (max-width: 768px) {
+    padding: 0 12px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 0 8px;
+  }
+}
